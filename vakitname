@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vakitnâme — Gizlilik Politikası</title>
+<style>
+  body { margin: 0; background: #faf8f2; color: #1d2a24; font: 17px/1.65 Georgia, "Times New Roman", serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 56px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; color: #14523a; }
+  h2 { font-size: 20px; margin: 32px 0 8px; color: #14523a; }
+  p, li { margin: 0 0 10px; }
+  .tarih { color: #5c6b63; font-size: 15px; margin-bottom: 24px; }
+  a { color: #14523a; overflow-wrap: anywhere; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 8px 0 12px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #e2dccb; }
+  th { color: #14523a; }
+</style>
+</head>
+<body>
+<main>
+<h1>Vakitnâme Gizlilik Politikası</h1>
+<p class="tarih">Yürürlük tarihi: 23 Aralık 2026 · Geliştirici: ER games · İletişim: ergomania.games@gmail.com</p>
+<p>Vakitnâme; namaz vakitleri, ezan, kıble, günün âyeti, Kur'an okuma, Kur'an'dan konular ve zikirmatik içeren bir Android uygulamasıdır. Bu sayfa, uygulamanın hangi bilgileri nasıl kullandığını açıklar. Hesap açmanız gerekmez.</p>
+
+<h2>1. Cihazınızda kalan bilgiler</h2>
+<p>Aşağıdaki bilgiler yalnız telefonunuzda saklanır; geliştiriciye gönderilmez. Uygulamayı sildiğinizde hepsi silinir. Uygulamanın Android yedeklemesi kapalıdır.</p>
+<ul>
+  <li>Seçtiğiniz il, ilçe ve kayıtlı bölgeler</li>
+  <li>Tema, yazı boyutu, ses ve bildirim ayarları</li>
+  <li>Namaz takibi, kaza sayıları ve takvim işaretleri</li>
+  <li>Zikirmatik sayıları, Kur'an'da kaldığınız yer ve okuduğunuz konular</li>
+</ul>
+
+<h2>2. Konum</h2>
+<p>"Konumumu bul" düğmesine basarsanız uygulama telefonunuzdan yaklaşık konumunuzu ister. Bu konum telefonunuzda size en yakın ilçeyi bulmak, namaz vakitlerini ve kıble yönünü hesaplamak için kullanılır; geliştiriciye gönderilmez. İzin vermek zorunlu değildir; il ve ilçeyi listeden de seçebilirsiniz.</p>
+
+<h2>3. Bildirim, alarm ve ekran izinleri</h2>
+<p>Bildirimler telefonunuzda planlanır. İzinler şu amaçlarla istenir:</p>
+<ul>
+  <li><b>Kesin alarm:</b> ezanın ve hatırlatmaların vaktinde gelmesi</li>
+  <li><b>Tam ekran bildirim:</b> ezan ekranının kilit ekranında açılması</li>
+  <li><b>Diğer uygulamaların üzerinde gösterme:</b> telefon kullanılırken ezan ekranının doğrudan açılması. İsteğe bağlıdır; uygulama başka uygulamaların ekranını okumaz.</li>
+</ul>
+<p>Bu izinler bilgi toplamak için kullanılmaz.</p>
+
+<h2>4. Reklamlar (Google AdMob)</h2>
+<p>Uygulama ücretsizdir ve Google AdMob ile reklam gösterir. AdMob, reklam göstermek, reklamların etkisini ölçmek ve sahtekârlığı önlemek için şu bilgileri toplayabilir:</p>
+<table>
+  <tr><th>Bilgi</th><th>Amaç</th></tr>
+  <tr><td>Reklam kimliği ve cihaz bilgileri</td><td>Reklam gösterme, ölçüm, sahtekârlık önleme</td></tr>
+  <tr><td>IP adresinden çıkarılan yaklaşık konum</td><td>Reklamı bölgeye uygun gösterme</td></tr>
+  <tr><td>Reklamlarla etkileşim (gösterim, tıklama)</td><td>Ölçüm ve raporlama</td></tr>
+  <tr><td>Çökme ve tanılama bilgileri</td><td>Reklam altyapısının çalışması</td></tr>
+</table>
+<p>Bu bilgileri Google işler. Ayrıntılar: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites">Google'ın iş ortaklarından gelen bilgileri kullanımı</a>.</p>
+<p>Avrupa Ekonomik Alanı ve Birleşik Krallık'taki kullanıcılara reklam izni penceresi gösterilir; seçim uygulamanın Ayarlar bölümünden değiştirilebilir. Reklam kimliğinizi telefonunuzun Google ayarlarındaki reklam bölümünden silebilir ya da sıfırlayabilirsiniz.</p>
+
+<h2>5. İnternet bağlantısı</h2>
+<p>Yazı tipleri Google Fonts'tan indirilir; bu sırada IP adresiniz ve tarayıcı bilgisi Google sunucularına ulaşır. Tefsir bağlantısına dokunursanız Diyanet İşleri Başkanlığı'nın sitesi (kuran.diyanet.gov.tr) açılır ve o sitenin kendi kuralları geçerli olur.</p>
+
+<h2>6. Paylaşım ve satış</h2>
+<p>Geliştirici kişisel verilerinizi kendi sunucularında toplamaz ve satmaz. Reklam ve yazı tipi hizmetleri için bilgiler yukarıda belirtildiği gibi Google tarafından işlenir.</p>
+
+<h2>7. Çocuklar</h2>
+<p>Uygulama 13 yaşından küçük çocuklara yönelik değildir.</p>
+
+<h2>8. Haklarınız (KVKK)</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamındaki sorularınızı aşağıdaki adrese iletebilirsiniz. Cihazdaki verileri silmek için uygulamayı kaldırmanız yeterlidir. Reklam verileri için Google'ın araçlarını kullanabilirsiniz.</p>
+
+<h2>9. Değişiklikler</h2>
+<p>Bu politika değişirse bu sayfa güncellenir ve yukarıdaki yürürlük tarihi değişir.</p>
+
+<h2>10. İletişim</h2>
+<p>ER games · <a href="mailto:ergomania.games@gmail.com">ergomania.games@gmail.com</a></p>
+</main>
+</body>
+</html>
